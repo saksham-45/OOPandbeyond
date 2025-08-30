@@ -1,0 +1,59 @@
+Library Members & Books (Association)
+
+Create Book and Member classes.
+
+A Member can borrow multiple Books.
+
+Model this with association (the Member keeps a list of borrowed books, but books exist independently of members).
+
+Car and Engine (Composition)
+
+Create a Car class that owns an Engine.
+
+If the Car is destroyed, the Engine should also be destroyed.
+
+Show constructor & destructor behavior (__init__, __del__).
+
+Student and Course (Aggregation)
+
+Create Course and Student classes.
+
+A Student can enroll in multiple Courses.
+
+If a Student object is deleted, the Courses should still exist.
+
+Shape Hierarchy (Abstraction + Polymorphism)
+
+Abstract class Shape with abstract method area().
+
+Subclasses: Circle, Rectangle.
+
+Write a function that takes any Shape and calls area().
+
+Bank Accounts (Inheritance + Method Overriding)
+
+Base class Account with deposit/withdraw.
+
+Subclass SavingsAccount that applies interest.
+
+Subclass CheckingAccount that prevents overdraft.
+
+Override methods as needed.
+
+Company Employees (Association + Inheritance)
+
+Base class Employee with name and salary.
+
+Subclass Manager with department.
+
+Subclass Developer with programming language.
+
+A Manager has an association with multiple Employees they manage.
+
+Payment System (Abstraction)
+
+Abstract class Payment with method pay(amount).
+
+Subclasses: CashPayment, CardPayment.
+
+Show how polymorphism lets you handle both with the same interface.
